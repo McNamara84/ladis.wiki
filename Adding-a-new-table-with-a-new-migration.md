@@ -71,3 +71,10 @@ $table->foreignId('federal_state_id')->constrained('federal_states') // Minimum
       ->onDelete('cascade') // If needed
       ->onUpdate('cascade'); // If needed
 ```
+
+## Step 6: Adding indexes if needed
+For better query performance we have mentioned some columns to have an index. You can add an index with `index()`.
+
+Example: `$table->index('parent_id', 'fk_material_material1_idx');`
+
+More Informations on indexes you can find [here](https://laravel.com/docs/12.x/migrations#indexes).
