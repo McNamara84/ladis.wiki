@@ -63,3 +63,11 @@ Add these after the column type:
 * `->unsigned()` allows only positive numbers$table->integer('age')->unsigned();
 
 You can find all possible column modifiers in Laravel [here](https://laravel.com/docs/12.x/migrations#column-modifiers).
+
+## Step 5: Adding foreign keys if needed (1:1, 1:n)
+For relationships between tables you can make specify a column as a foreign key:
+```
+$table->foreignId('category_id')->constrained() // Minimum
+      ->onDelete('cascade') // If needed
+      ->onUpdate('cascade'); // If needed
+```
