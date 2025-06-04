@@ -40,3 +40,15 @@ return new class extends Migration
 
 ## Step 3: Define your table structure
 Add columns between `$table->id();` and `$table->timestamps();`:
+
+```
+public function up(): void
+{
+    Schema::create('TABLE_NAME', function (Blueprint $table) {
+        $table->id();
+        // Add your columns here
+        $table->string('BEISPIELNAME'); // This is an example for a column with datatype string
+        $table->timestamps();
+    });
+}
+```
