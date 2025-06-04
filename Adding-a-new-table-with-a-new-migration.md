@@ -67,7 +67,7 @@ You can find all possible column modifiers in Laravel [here](https://laravel.com
 ## Step 5: Adding foreign keys if needed (1:1, 1:n)
 For relationships between tables you can make specify a column as a foreign key:
 ```
-$table->foreignId('category_id')->constrained() // Minimum
+$table->foreignId('federal_state_id')->constrained('federal_states') // Minimum
       ->onDelete('cascade') // If needed
       ->onUpdate('cascade'); // If needed
 ```
