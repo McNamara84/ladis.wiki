@@ -1,3 +1,3 @@
-Welcome to the cleanup-laser-database wiki!
+Welcome to the PROJECTNAME wiki!
 
 [[Installation for developer environment]]
