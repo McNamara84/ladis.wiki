@@ -54,3 +54,12 @@ public function up(): void
 ```
 
 You can find all possible data types in Laravel [here](https://laravel.com/docs/12.x/migrations#available-column-types).
+
+## Step 4: Set column modifiers where needed
+Add these after the column type:
+* `->nullable()` allows NULL values. Example: `$table->text('description')->nullable();`
+* `->default($value)` sets default value. Example: `$table->integer('status')->default(1);`
+* `->unique()` adds unique constraint Example: `$table->char('postal_code', 5)->unique();`
+* `->unsigned()` allows only positive numbers$table->integer('age')->unsigned();
+
+You can find all possible column modifiers in Laravel [here](https://laravel.com/docs/12.x/migrations#column-modifiers).
