@@ -52,3 +52,5 @@ public function up(): void
     });
 }
 ```
+
+You can find all possible data types in Laravel [here](https://laravel.com/docs/12.x/migrations#available-column-types).
