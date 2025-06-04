@@ -11,5 +11,32 @@ Naming convention for TBALENAME: plural, lowercase
 
 This creates a new file in `database/migrations/` with a template.
 
-## 
+## Step 2: Open the migration file
+Navigate to database/migrations/ and open the newly created file. You'll see:
 
+```
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('TABLE_NAME', function (Blueprint $table) {
+            $table->id();
+            $table->timestamps();
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('TABLE_NAME');
+    }
+};
+```
+
+## Step 3: Define your table structure
+Add columns between `$table->id();` and `$table->timestamps();`:
