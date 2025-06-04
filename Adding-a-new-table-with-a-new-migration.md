@@ -78,3 +78,13 @@ For better query performance we have mentioned some columns to have an index. Yo
 Example: `$table->index('parent_id', 'fk_material_material1_idx');`
 
 More Informations on indexes you can find [here](https://laravel.com/docs/12.x/migrations#indexes).
+
+## Step 7: Run the migration
+
+* Execute the migration to create the table: `php artisan migrate`
+* Rollback the last migration if something does not work: `php artisan migrate:rollback`
+* Rollback all migrations if something really strange does not work: `php artisan migrate:reset`
+
+## Troubleshooting
+Here you can write down error messages and their solutions yourself:
+* 
