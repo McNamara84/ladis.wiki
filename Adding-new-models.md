@@ -73,3 +73,5 @@ protected $casts = [
         'postal_code' => 'string',
     ];
 ```
+
+## Step 6: Define relationships
