@@ -75,3 +75,11 @@ protected $casts = [
 ```
 
 ## Step 6: Define relationships
+### For 1:1 relations
+A City belongs to a Federal State:
+```
+public function federalState(): BelongsTo
+  {
+      return $this->belongsTo(FederalState::class);
+  }
+```
