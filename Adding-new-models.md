@@ -83,3 +83,12 @@ public function federalState(): BelongsTo
       return $this->belongsTo(FederalState::class);
   }
 ```
+
+### For 1:n relations
+A Federal State has many Cities:
+```
+public function cities(): HasMany
+{
+    return $this->hasMany(City::class);
+}
+```
