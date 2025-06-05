@@ -64,3 +64,12 @@ class City extends Model
     protected $guarded = ['id'];
 }
 ```
+
+## Step 5: Define attribute casting if needed
+Sometimes we cannot determine whether a data type in the controller has the same type as in the database. In our example city, we have exactly such a case. In the database, we store the postal code as a string, but it is very possible that we treat the postal code as integers in the controller. To avoid acidentally trying to store the postal code as numbers, we have to cast it:
+
+```
+protected $casts = [
+        'postal_code' => 'string',
+    ];
+```
