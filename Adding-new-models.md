@@ -34,3 +34,33 @@ class City extends Model
     protected $table = 'cities';
 }
 ```
+
+## Step 4: Define fillable or guarded properties
+Protect against mass assignment vulnerabilities:
+
+```
+class City extends Model
+{
+    use HasFactory;
+    
+    /**
+     * The attributes that are mass assignable.
+     *
+     * @var array<string>
+     */
+    protected $fillable = [
+        'federal_state_id',
+        'name',
+        'postal_code',
+    ];
+    
+    // OR use guarded (but not both!)
+    
+    /**
+     * The attributes that aren't mass assignable.
+     *
+     * @var array<string>
+     */
+    protected $guarded = ['id'];
+}
+```
