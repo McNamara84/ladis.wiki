@@ -52,7 +52,7 @@ return new class extends Migration
 
 ## Step 3: Define your table structure
 
-> [!TIP] Documentation
+> [!TIP]
 > You can find all possible data types in Laravel [here][laravel:migration:types].
 
 Add columns between `$table->id();` and `$table->timestamps();`:
@@ -71,7 +71,7 @@ public function up(): void
 
 ## Step 4: Set column modifiers where needed
 
-> [!TIP] Documentation
+> [!TIP]
 > You can find all possible column modifiers in Laravel [here][laravel:migration:modifiers].
 
 Add these after the column type:
@@ -101,7 +101,7 @@ $table->foreignId('federal_state_id')->constrained('federal_states') // Minimum
 
 ## Step 6: Adding indexes if needed
 
-> [!TIP] Documentation
+> [!TIP]
 > More Informations on indexes you can find [here][laravel:migration:indexes].
 
 For better query performance we have mentioned some columns to have an index. You can add an index with `index()`.
