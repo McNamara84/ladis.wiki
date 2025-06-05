@@ -1,9 +1,9 @@
 ## Step 1: Create a new model template
 Open your terminal and navigate to your Laravel project root directory. Run:
 
-`php artisan make:model MODEL_NAME`
+`php artisan make:model MODELNAME`
 
-Example: `php artisan make:model Material`
+Example: `php artisan make:model City`
 
 Naming convention for Laravel models: Singular, first letter capitalized, rest camel case
 
@@ -17,8 +17,20 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class Product extends Model
+class City extends Model
 {
     //
+}
+```
+
+## Step 3: Define the table name if needed
+Laravel expects table names to be plural and model names to be singular, because they are individual instances of PHP classes. If this causes problems (e.g., it will not work for Cities and City), please adjust it as follows:
+
+```
+class City extends Model
+{
+    use HasFactory;
+    
+    protected $table = 'cities';
 }
 ```
