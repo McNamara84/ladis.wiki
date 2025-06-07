@@ -31,7 +31,8 @@
 [Node:download]: https://nodejs.org/en/download
 [NPM]: https://www.npmjs.com
 [JS]: https://ecma-international.org/publications-and-standards/standards/ecma-262/
-[Laravel] https://laravel.com
+[Laravel]: https://laravel.com
+
 <!-- End References Index -->
 
 # Development Environment Setup
@@ -53,6 +54,9 @@ Before you can start developing, you'll need to install several tools. Follow th
 > The [GitHub Desktop] application provides a user-friendly GUI and uses a bundled version of Git, so you don't have to install Git manually.
 
 For users comfortable with terminal commands,  [GitHub CLI] provides an efficient way to interact with remote repositories and is a nice companion to `git`.
+
+> [!NOTE]
+> On macOS you might need to install the Xcode Command Line Tools. Run `xcode-select --install`.
 
 ### PHP (Required)
 
