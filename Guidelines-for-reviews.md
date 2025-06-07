@@ -1,0 +1,27 @@
+## For both (authors of pull requests and reviewers of pull requests)
+### Be respectful / Ask - Explain - Suggest
+Always be considerate and respectful, specifically:
+- don't judge
+- don't blame
+- don't be arrogant
+- don't use sarcasm.
+
+Instead:
+- ask questions, assuming that everyone is intelligent and well-meaning
+- explain your point of view in an explicit manner, even if it's a bit more verbose
+- suggest.
+
+Respect and humility remove all frictions. Clarity dispels all doubts about your intentions. Suggesting creates the conditions for improvement.
+
+At the end, the goal is to have better, more meaningful conversations and to save time and energy.
+
+### Offer encouragement & appreciation / Give positive feedback
+Code reviews often just focus on mistakes, but they should also offer encouragement and appreciation for good practices.
+
+Whether you learned something thanks to a comment written by one of your peers, or when you read an elegant piece of code, or even just to congratulate the good work, say: "thank you!", "great!", "nice!".
+
+It makes a huge difference to receive positive feedback!
+
+## For authors
+
+## For reviewers
