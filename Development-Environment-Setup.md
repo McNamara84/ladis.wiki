@@ -31,7 +31,7 @@
 [Node:download]: https://nodejs.org/en/download
 [NPM]: https://www.npmjs.com
 [JS]: https://ecma-international.org/publications-and-standards/standards/ecma-262/
-[Laravel]: https://laravel.com
+[Laravel] https://laravel.com
 <!-- End References Index -->
 
 # Development Environment Setup
@@ -149,36 +149,36 @@ These aren't required and are general recommendations to make working with commo
 
 ## References
 
-- [PHP: Hypertext Preprocessor](https://www.php.net/)
-- [PHP: Downloads](https://www.php.net/downloads.php)
-- [PHP: Installation and Configuration - Manual](https://www.php.net/manual/en/install.php)
-- [PHP For Windows: Binaries and sources Releases](https://windows.php.net/download/)
-- [PHP: Installation on macOS - Manual](https://www.php.net/manual/en/install.macosx.php)
-- [PHP: Installation on Unix systems - Manual](https://www.php.net/manual/en/install.unix.php)
-- [Git](https://git-scm.com/)
-- [Git - Downloads](https://git-scm.com/downloads)
-- [GitHub Desktop | Simple collaboration from your desktop](https://github.com/apps/desktop)
-- [GitHub CLI | Take GitHub to the command line](https://cli.github.com/)
-- [Visual Studio Code - Code Editing. Redefined](https://code.visualstudio.com/)
-- [Extensions for Visual Studio family of products | Visual Studio Marketplace](https://marketplace.visualstudio.com/VSCode)
-- [Use extensions in Visual Studio Code](https://code.visualstudio.com/docs/getstarted/extensions)
-- [VSCodium - Open Source Binaries of VSCode](https://vscodium.com/)
-- [Open VSX Registry](https://open-vsx.org/)
-- [EditorConfig](https://editorconfig.org/)
-- [editorconfig/editorconfig-vscode: EditorConfig extension for Visual Studio Code](https://github.com/editorconfig/editorconfig-vscode)
-- [PHP Tools for Visual Studio and VS Code by DEVSENSE](https://www.devsense.com/en/features#vscode)
-- [Laravel - The PHP Framework For Web Artisans](https://laravel.com/)
-- [Composer – Open VSX Registry](https://open-vsx.org/extension/devsense/composer-php-vscode)
-- [IntelliPHP - AI Autocomplete for PHP – Open VSX Registry](https://open-vsx.org/extension/devsense/intelli-php-vscode)
-- [PHP Profiler – Open VSX Registry](https://open-vsx.org/extension/devsense/profiler-php-vscode)
-- [Composer](https://getcomposer.org/)
-- [Command-line interface / Commands - Composer](https://getcomposer.org/doc/03-cli.md#environment-variables)
-- [Packagist](https://packagist.org/)
-- [Xdebug - Debugger and Profiler Tool for PHP](https://xdebug.org/)
-- [Markdown and Visual Studio Code](https://code.visualstudio.com/docs/languages/markdown)
-- [markdown-all-in-one – Open VSX Registry](https://open-vsx.org/extension/yzhang/markdown-all-in-one)
-- [Even Better TOML – Open VSX Registry](https://open-vsx.org/extension/tamasfe/even-better-toml)
-- [Node.js — Run JavaScript Everywhere](https://nodejs.org/en)
-- [Node.js — Download Node.js®](https://nodejs.org/en/download)
-- [npm | Home](https://www.npmjs.com/)
-- [ECMA-262 - Ecma International](https://ecma-international.org/publications-and-standards/standards/ecma-262/)
+- [PHP: Hypertext Preprocessor][PHP]
+- [PHP: Downloads][PHP:downloads]
+- [PHP: Installation and Configuration - Manual][PHP:installation]
+- [PHP For Windows: Binaries and sources Releases][PHP:windows]
+- [PHP: Installation on macOS - Manual][PHP:mac]
+- [PHP: Installation on Unix systems - Manual][PHP:unix]
+- [Git][Git]
+- [Git - Downloads][Git:downloads]
+- [GitHub Desktop | Simple collaboration from your desktop][GitHub Desktop]
+- [GitHub CLI | Take GitHub to the command line][GitHub CLI]
+- [Visual Studio Code - Code Editing. Redefined][VSC]
+- [Extensions for Visual Studio family of products | Visual Studio Marketplace][VSC:market]
+- [Use extensions in Visual Studio Code][VSC:ext]
+- [VSCodium - Open Source Binaries of VSCode][VSCodium]
+- [Open VSX Registry][OVSX]
+- [EditorConfig][EditorConfig]
+- [editorconfig/editorconfig-vscode: EditorConfig extension for Visual Studio Code][EditorConfig:VSC]
+- [PHP Tools for Visual Studio and VS Code by DEVSENSE][PHP Tools]
+- [Laravel - The PHP Framework For Web Artisans][Laravel]
+- [Composer – Open VSX Registry][PHP Tools:composer]
+- [IntelliPHP - AI Autocomplete for PHP – Open VSX Registry][PHP Tools:intelli]
+- [PHP Profiler – Open VSX Registry][PHP Tools:profiler]
+- [Composer][Composer]
+- [Command-line interface / Commands - Composer][Composer:ev]
+- [Packagist][Packagist]
+- [Xdebug - Debugger and Profiler Tool for PHP][Xdebug]
+- [Markdown and Visual Studio Code][VSC:md]
+- [markdown-all-in-one – Open VSX Registry][VSX:MD]
+- [Even Better TOML – Open VSX Registry][VSX:TOML]
+- [Node.js — Run JavaScript Everywhere][Node]
+- [Node.js — Download Node.js®][Node:download]
+- [npm | Home][NPM]
+- [ECMA-262 - Ecma International][JS]
