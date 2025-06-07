@@ -32,7 +32,15 @@
 [NPM]: https://www.npmjs.com
 [JS]: https://ecma-international.org/publications-and-standards/standards/ecma-262/
 [Laravel]: https://laravel.com
-
+[GH:clone]: https://docs.github.com/en/get-started/git-basics/about-remote-repositories
+[Git:config]: https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+[VSC:cp]: https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette
+[Laravel:db]: https://laravel.com/docs/12.x/database
+[SQLite]: https://www.sqlite.org
+[Laravel:conf]: https://laravel.com/docs/12.x/configuration#environment-configuration
+[Artisan]: https://laravel.com/docs/12.x/artisan
+[Vite]: https://vite.dev
+[concurrently]: https://www.npmjs.com/package/concurrently
 <!-- End References Index -->
 
 # Development Environment Setup
@@ -147,9 +155,188 @@ These aren't required and are general recommendations to make working with commo
 - [Markdown All in One][VSX:MD] enhances the [built-in language features for markdown editing][VSC:md].
 - [Even Better TOML][VSX:TOML] makes editing TOML files even better.
 
-## A lot more to come …
+## Initial Installation
 
-… next steps in progress
+Once you have all the prerequisites installed, you can set up the project locally. This process involves cloning the repository and installing the required dependencies.
+
+### Step 1: Clone the Repository
+
+First, you need to get a local copy of the project. You can do this using [Git] from the command line or through a GUI application like [GitHub Desktop].
+
+> [!IMPORTANT]
+> A repository can be cloned using [different URLs][GH:clone]. Which one you should use depends on your [git config][Git:config].
+
+#### Using Git Command Line
+
+1. Open your terminal or command prompt
+2. Navigate to the directory where you want to store the project
+3. Clone the repository:
+   ```bash
+   # Replace <URL> with the actual URL!
+   git clone <URL>
+   cd cleanup-laser-database
+   ```
+
+#### Using GitHub Desktop
+
+1. Open [GitHub Desktop]
+2. Click **File** → **Clone repository**
+3. Enter the repository URL or search for it if you have access
+4. Choose your local path and click **Clone**
+
+> [!TIP]
+> If you're new to Git, the [GitHub Desktop] application provides an intuitive interface for version control operations.
+
+### Step 2: Install PHP Dependencies
+
+This project uses [Composer] to manage PHP dependencies. The `composer.json` file contains all the required packages for the application to run properly.
+
+1. Navigate to the project directory in your terminal
+2. Install PHP dependencies:
+   ```bash
+   composer install
+   ```
+
+> [!NOTE]
+> If you installed the [PHP Tools][PHP Tools:composer] extension, [Composer] should be available automatically. Otherwise, make sure Composer is installed and available in your system `PATH`.
+> 
+> PHP Tools also exposes Composer commands via the [Command Palette][VSC:cp]. This way it's possible to run Composer commands and scripts even if the executable is not in `PATH` and thus not available in the terminal.
+
+The installation process will:
+- Download all PHP packages defined in `composer.json`
+- Create a `vendor/` directory with all dependencies
+- Generate the Composer autoloader for efficient class loading
+
+### Step 3: Install JavaScript Dependencies
+
+The project uses [Node.js][Node] and [NPM] for managing frontend assets and build tools.
+
+In the same project directory, install JavaScript dependencies:
+
+```bash
+npm install
+```
+
+This command will:
+- Read the `package.json` file for dependency definitions
+- Download and install all required Node packages
+- Create a `node_modules/` directory with the dependencies
+- Generate or update the `package-lock.json` file for dependency locking
+
+> [!NOTE]
+> The installation might take a few minutes depending on your internet connection and the number of dependencies.
+
+### Step 4: Preparing the Database
+
+Laravel provides first-party support for [five different databases][Laravel:db].
+
+> [!TIP]
+> By far the simplest method is to use [SQLite] and we'll assume this database type in this guide. Feel free to choose any other DB if you're comfortable with running your own local DB server.
+
+Create the SQLite database by running this command in the project's root directory:
+
+```bash
+touch database/database.sqlite
+```
+
+SQLite is an in-process library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine. Creating the file is all that's necessary.
+
+In the next step we'll update the Laravel environment and configure the database connection.
+
+### Step 5: Environment Configuration
+
+Laravel applications [use environment files to manage configuration settings][Laravel:conf] that vary between different users and environments (development, staging, production).
+
+1. Copy the example environment file:
+   ```bash
+   cp .env.example .env
+   ```
+
+2. Open the `.env` file in your code editor and configure the database connection.
+   ```ini
+   DB_CONNECTION=sqlite
+   DB_DATABASE=database/database.sqlite
+   ```
+
+Unless you want to get fancy, like using a custom local domain, there's nothing else to configure.
+
+> [!CAUTION]
+> Never commit your `.env` file to version control as it may contain sensitive information like database credentials and API keys.
+
+### Step 6: Generate Application Key
+
+[Laravel] requires a unique application key for encryption and security purposes. This key is generated with [Artisan], the command line interface included with Laravel. 
+
+Generate the application key:
+
+```bash
+php artisan key:generate
+```
+
+This command will automatically update your `.env` file with a new `APP_KEY` value.
+
+### Step 7: Database Setup
+
+Before you can use the application, you need to set up the database structure. Again `artisan` provides a command for that.
+
+1. Run the database migrations:
+   ```bash
+   php artisan migrate
+   ```
+
+This will create all the necessary database tables as defined in the project's migration files.
+
+> [!NOTE]
+> Make sure your database connection is properly configured in the `.env` file before running migrations.
+
+## Start the Development Server
+
+[Laravel] includes a built-in development server for local testing. It's started by running the following command:
+
+```bash
+php artisan serve
+```
+
+> [!IMPORTANT]
+> Running just the Laravel server is not enough for our setup.
+
+If you navigate to `http://localhost:8000` right now, you'll see an error message complaining that the file `public/build/manifest.json` is missing. This `manifest.json` is generated by [Vite], the frontend build tool used in our project.
+
+In the `package.json` file you can see that there are two commands configured for Vite:
+
+1. `vite build`: This command will run the build process once.
+2. `vite dev`: This starts the Vite dev server with hot reloading.
+
+This is a pretty common configuration – you could say it's *canon*. Run any of those NPM scripts like this:
+
+```bash
+npm run <script-name>
+```
+
+> [!TIP]
+> Don't run the dev servers independently or run `vite build` manually!
+
+Instead of starting the two servers manually, we'll utilize the scripts defined in `composer.json`. Take a look at that file and you'll find a lot of convenience scripts. The Composer `dev` script will run Laravel and Vite in parallel using a package called [concurrently].
+
+### Start the dev server with hot reloading:
+```bash
+composer run-script dev
+```
+
+You'll see exactly what the command does:
+
+![Output of the PROJECTNAME development server](assets/dev-server-logs.png)
+
+Open your web browser and navigate to [http://localhost:8000](http://localhost:8000)
+
+> [!TIP]
+> The development server will continue running until you stop it with `Ctrl+C` in your terminal.
+
+### Verification
+
+If everything is set up correctly, this is what you should be able to see without any errors:
+
+![The laser app front-page](assets/app-welcome.png)
 
 ## References
 
@@ -186,3 +373,12 @@ These aren't required and are general recommendations to make working with commo
 - [Node.js — Download Node.js®][Node:download]
 - [npm | Home][NPM]
 - [ECMA-262 - Ecma International][JS]
+- [About remote repositories - GitHub Docs][GH:clone]
+- [Git - Git Configuration][Git:config]
+- [Command Palette | VS Code User Interface][VSC:cp]
+- [Database: Getting Started - Laravel 12.x - The PHP Framework For Web Artisans][Laravel:db]
+- [SQLite Home Page][SQLite]
+- [Configuration - Laravel 12.x - The PHP Framework For Web Artisans][Laravel:conf]
+- [Artisan Console - Laravel 12.x - The PHP Framework For Web Artisans][Artisan]
+- [Vite | Next Generation Frontend Tooling][Vite]
+- [concurrently - npm][concurrently]
