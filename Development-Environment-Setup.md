@@ -31,7 +31,7 @@
 [Node:download]: https://nodejs.org/en/download
 [NPM]: https://www.npmjs.com
 [JS]: https://ecma-international.org/publications-and-standards/standards/ecma-262/
-[Laravel] https://laravel.com
+[Laravel]: https://laravel.com
 <!-- End References Index -->
 
 # Development Environment Setup
