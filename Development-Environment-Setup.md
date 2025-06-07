@@ -43,7 +43,7 @@
 [concurrently]: https://www.npmjs.com/package/concurrently
 <!-- End References Index -->
 
-# Development Environment Setup
+## Introduction
 
 This guide provides a step-by-step explanation for installing and setting up the local development environment for PROJECTNAME.
 
