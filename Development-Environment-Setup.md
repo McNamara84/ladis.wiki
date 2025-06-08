@@ -59,9 +59,8 @@ Before you can start developing, you'll need to install several tools. Follow th
 [Git] can be installed in various ways. Choose one option based on your comfort level. The [Downloads page][Git:downloads] offers installers for the command-line interface and also GUI applications.
 
 > [!TIP]
-> The [GitHub Desktop] application provides a user-friendly GUI and uses a bundled version of Git, so you don't have to install Git manually.
-
-For users comfortable with terminal commands,  [GitHub CLI] provides an efficient way to interact with remote repositories and is a nice companion to `git`.
+> - The [GitHub Desktop] application provides a user-friendly GUI and uses a bundled version of Git, so you don't have to install Git manually.
+> - For users comfortable with terminal commands,  [GitHub CLI] provides an efficient way to interact with remote repositories and is a nice companion to `git`.
 
 > [!NOTE]
 > On macOS you might need to install the Xcode Command Line Tools. Run `xcode-select --install`.
@@ -73,23 +72,19 @@ For users comfortable with terminal commands,  [GitHub CLI] provides an efficien
 > [!IMPORTANT]
 > The minimum version is `PHP 8.2` or higher as per the composer configuration (`composer.json`).
 
-> [!TIP]
-> Please refer to the [PHP Installation and Configuration manual][PHP:installation] for details.
-
 1. [Download][PHP:downloads] and install PHP
 2. Verify the installation by running `php -v` in your terminal. You should see a line like this: `PHP 8.4.7 (cli) (built: May  6 2025 12:31:58) (NTS)`
 
+> [!TIP]
+> Please refer to the [PHP Installation and Configuration manual][PHP:installation] for details.
+
 ### Node.js (Required)
 
-[Node.js][Node] (*Node*) is a free, open-source, cross-platform [JavaScript][JS] (*JS*) runtime environment. It allows running JS outside the browser. This project uses Node for frontend asset compilation.
+This project uses [Node.js][Node] (*Node*) for frontend asset compilation.
 
-Pick a suitable installation method from the [downloads page][Node:download] and choose one of the LTS (long-term support) versions.
+Node is a free, open-source, cross-platform [JavaScript][JS] (*JS*) runtime environment. It allows running JS outside the browser. Node comes with its own package and dependency manager called [NPM]. it will be installed automatically.
 
-> [!NOTE]
-> Node comes with its own package and dependency manager called [NPM]. it will be installed automatically.
-
-> [!TIP]
-> Advanced users might want to use a version manager for the installation.
+Pick a suitable installation method from the [downloads page][Node:download] and choose one of the LTS (long-term support) versions. Advanced users might want to use a version manager for the installation.
 
 Once you have Node installed, verify it by running `node -v` and `npm -v` in your terminal.
 
@@ -184,9 +179,6 @@ First, you need to get a local copy of the project. You can do this using [Git] 
 3. Enter the repository URL or search for it if you have access
 4. Choose your local path and click **Clone**
 
-> [!TIP]
-> If you're new to Git, the [GitHub Desktop] application provides an intuitive interface for version control operations.
-
 ### Step 2: Install PHP Dependencies
 
 This project uses [Composer] to manage PHP dependencies. The `composer.json` file contains all the required packages for the application to run properly.
@@ -279,10 +271,11 @@ This command will automatically update your `.env` file with a new `APP_KEY` val
 
 Before you can use the application, you need to set up the database structure. Again `artisan` provides a command for that.
 
-1. Run the database migrations:
-   ```bash
-   php artisan migrate
-   ```
+Run the database migrations:
+
+```bash
+php artisan migrate
+```
 
 This will create all the necessary database tables as defined in the project's migration files.
 
@@ -304,8 +297,8 @@ If you navigate to `http://localhost:8000` right now, you'll see an error messag
 
 In the `package.json` file you can see that there are two commands configured for Vite:
 
-1. `vite build`: This command will run the build process once.
-2. `vite dev`: This starts the Vite dev server with hot reloading.
+1. `"build": "vite build"`: This command will run the build process once.
+2. `"dev": "vite"`: This starts the Vite dev server with hot reloading.
 
 This is a pretty common configuration – you could say it's *canon*. Run any of those NPM scripts like this:
 
