@@ -29,3 +29,23 @@ class InstitutionTest extends TestCase
     }
 }
 ```
+
+## Step 3: Create test methods
+
+Test method naming convention: Start with `test_, use descriptive names in snake_case, describe what the test is verifying.
+
+Example:
+```
+public function test_get_types_returns_all_expected_values(): void
+    {
+        $expected = [
+            Institution::TYPE_CLIENT,
+            Institution::TYPE_CONTRACTOR,
+            Institution::TYPE_MANUFACTURER,
+        ];
+
+        $this->assertEquals($expected, Institution::getTypes());
+    }
+```
+
+This is our first test case in this unit test. It checks whether the `getTypes()` method from the `Institution` class returns all expected types for our concept Institution.
