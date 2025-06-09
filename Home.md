@@ -5,3 +5,4 @@ Welcome to the PROJECTNAME wiki!
 * [[Guidelines for reviews]]
 * [[Adding a new table with a new migration]]
 * [[Adding new models]]
+* [[Adding unit tests]]
