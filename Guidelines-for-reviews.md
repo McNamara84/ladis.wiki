@@ -23,5 +23,7 @@ Whether you learned something thanks to a comment written by one of your peers, 
 It makes a huge difference to receive positive feedback!
 
 ## For authors
+### The first reviewer is you
+After creating the pull request and before inviting anyone, take some time to assess your own code. Reviewing your changes outside of your IDE could help you spotting inconsistencies, mistakes, missing parts, or even finding easier ways to solve the problem at hand.
 
 ## For reviewers
