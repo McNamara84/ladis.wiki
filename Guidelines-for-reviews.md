@@ -27,3 +27,5 @@ It makes a huge difference to receive positive feedback!
 After creating the pull request and before inviting anyone, take some time to assess your own code. Reviewing your changes outside of your IDE could help you spotting inconsistencies, mistakes, missing parts, or even finding easier ways to solve the problem at hand.
 
 ## For reviewers
+### The other person is you
+Always consider the potential impact of your words, not just their original intent. Ask yourself how you would react to the words you're about to post. Take some time to write comments that are not only helpful but also kind as the other person is you.
