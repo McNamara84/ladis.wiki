@@ -92,6 +92,12 @@ protected $casts = [
 ## Step 6: Define relationships
 
 ### For 1:1 relations
+The library BelongsTo is essential
+
+```php
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+```
+
 
 A City belongs to a Federal State:
 
@@ -103,6 +109,11 @@ public function federalState(): BelongsTo
 ```
 
 ### For 1:n relations
+The library HasMany is essential
+```php
+use Illuminate\Database\Eloquent\Relations\HasMany;
+```
+
 
 A Federal State has many Cities:
 
