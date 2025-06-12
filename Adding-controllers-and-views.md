@@ -16,3 +16,11 @@ public function index()
         return view('changelog');
     }
 ```
+
+## Step 4: Adding a route to the controller
+Open the file `routes\web.php` and add a new route. In my case I would like to make a route for `/changelog`:
+```
+Route::get('/changelog', [ChangelogController::class, 'index']);
+```
+> [!NOTE]
+>When we now call [localhost:8000/changelog](http://localhost:8000/changelog), this route calls the `index()` method in the controller (in my case, ChangelogController). Since we only wrote in `index()` that the new view should be called, our newly created view is now displayed at [localhost:8000/changelog](http://localhost:8000/changelog).
