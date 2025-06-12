@@ -6,3 +6,4 @@ Welcome to the PROJECTNAME wiki!
 * [[Adding a new table with a new migration]]
 * [[Adding new models]]
 * [[Adding unit tests]]
+* [[Adding controllers]]
