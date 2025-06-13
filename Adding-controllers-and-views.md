@@ -54,10 +54,33 @@ The view `resources\views\layouts\app.blade.php` specifies cross-page elements (
 Basically, we have now created a stylish new subpage and can already access it in the browser. However, if we write all the data directly into the view, we will only have a static page. We would then have to regularly adjust the content in the HTML structure of the view under `resources\views\changelog.blade.php`. To enable the data to be generated dynamically in the controller, we will next edit our controller and have it pass a few variables to the view:
 ```
 public function index()
-    {
-        $pageTitle = 'Project Changelog';
-        $lastUpdated = '2025-06-13';
-        
-        return view('changelog', compact('pageTitle', 'lastUpdated'));
-    }
+{
+   $pageTitle = 'Project Changelog';
+   $lastUpdated = '2025-06-13';
+
+   return view('changelog', compact('pageTitle', 'lastUpdated'));
+}
+```
+## Step 7: Show variables in the view
+The newly defined variables are now passed from the controller to the view, but the view does not display them because we have not yet placed placeholders for displaying these two pieces of data in the view. We will do that now and adjust our view under `resources\views\changelog.blade.php`:
+```
+@extends('layouts.app')
+
+@section('title', 'Changelog - Laser-Projekt - FH Potsdam')
+
+@section('content')
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h1 class="card-title text-primary">{{ $pageTitle }}</h1>
+                    <p class="text-muted small mb-4">Last updated: {{ $lastUpdated }}</p>
+                    <p class="card-text">Welcome to our changelog page!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@endsection
 ```
