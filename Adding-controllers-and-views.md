@@ -84,3 +84,5 @@ The newly defined variables are now passed from the controller to the view, but 
 </div>
 @endsection
 ```
+> [!NOTE]
+>The page should now display the dynamic title and last updated date with Bootstrap styling. Check via development server.
