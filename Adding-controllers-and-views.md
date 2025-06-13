@@ -47,3 +47,5 @@ The view `resources\views\layouts\app.blade.php` specifies cross-page elements (
 </div>
 @endsection
 ```
+> [!NOTE]
+>For now, we will ignore lines that contain @extends, @section, and @endsection, for example. These are Blade directives that we will discuss later. Blade is Laravel's template engine.
