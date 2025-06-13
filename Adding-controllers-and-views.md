@@ -61,7 +61,7 @@ public function index()
    return view('changelog', compact('pageTitle', 'lastUpdated'));
 }
 ```
-## Step 7: Show variables in the view
+## Step 7: Showing variables in the view
 The newly defined variables are now passed from the controller to the view, but the view does not display them because we have not yet placed placeholders for displaying these two pieces of data in the view. We will do that now and adjust our view under `resources\views\changelog.blade.php`:
 ```
 @extends('layouts.app')
