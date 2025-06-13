@@ -24,3 +24,26 @@ Route::get('/changelog', [ChangelogController::class, 'index']);
 ```
 > [!NOTE]
 >When we now call [localhost:8000/changelog](http://localhost:8000/changelog), this route calls the `index()` method in the controller (in my case, ChangelogController). Since we only wrote in `index()` that the new view should be called, our newly created view is now displayed at [localhost:8000/changelog](http://localhost:8000/changelog).
+
+## Step 5: Editing the view
+The view `resources\views\layouts\app.blade.php` specifies cross-page elements (e.g. logo, navigation bar, etc), while our new view resources\views\changelog.blade.php contains the actual content of our new page. Now let's customize this content a bit, as it is currently empty:
+```
+@extends('layouts.app')
+
+@section('title', 'Changelog - Laser-Projekt - FH Potsdam')
+
+@section('content')
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card">
+                <div class="card-body">
+                    <h1 class="card-title">Changelog</h1>
+                    <p class="card-text">Welcome to our changelog page!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@endsection
+```
