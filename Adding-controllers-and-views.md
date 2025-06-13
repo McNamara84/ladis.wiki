@@ -49,3 +49,15 @@ The view `resources\views\layouts\app.blade.php` specifies cross-page elements (
 ```
 > [!NOTE]
 >For now, we will ignore lines that contain @extends, @section, and @endsection, for example. These are Blade directives that we will discuss later. Blade is Laravel's template engine.
+
+## Step 6: Pass Data to the View
+Basically, we have now created a stylish new subpage and can already access it in the browser. However, if we write all the data directly into the view, we will only have a static page. We would then have to regularly adjust the content in the HTML structure of the view under `resources\views\changelog.blade.php`. To enable the data to be generated dynamically in the controller, we will next edit our controller and have it pass a few variables to the view:
+```
+public function index()
+    {
+        $pageTitle = 'Project Changelog';
+        $lastUpdated = '2025-06-13';
+        
+        return view('changelog', compact('pageTitle', 'lastUpdated'));
+    }
+```
