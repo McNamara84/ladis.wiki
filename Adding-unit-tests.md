@@ -48,7 +48,8 @@ public function test_get_types_returns_all_expected_values(): void
     }
 ```
 > [!NOTE]
-> Don't forget to delete the example method `test_example()` from the new test file.
+> - Don't forget to delete the example method `test_example()` from the new test file.
+> - Naming convention for test methods is `test_DEXCRIPEWHATYOUARETESTING()` and snake_case.
 
 This is our first test case in this unit test. It checks whether the `getTypes()` method from the `Institution` class returns all expected types for our concept Institution.
 
