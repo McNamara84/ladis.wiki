@@ -51,3 +51,7 @@ public function test_get_types_returns_all_expected_values(): void
 > Don't forget to delete the example method `test_example()` from the new test file.
 
 This is our first test case in this unit test. It checks whether the `getTypes()` method from the `Institution` class returns all expected types for our concept Institution.
+
+## Step 4: Execute tests
+
+Run `php artisan test --coverage` to run all unit tests in one batch and get the coverage.
