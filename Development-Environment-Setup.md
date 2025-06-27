@@ -41,6 +41,8 @@
 [Artisan]: https://laravel.com/docs/12.x/artisan
 [Vite]: https://vite.dev
 [concurrently]: https://www.npmjs.com/package/concurrently
+[Environment variable]: https://en.wikipedia.org/wiki/Environment_variable
+[Git:Tagging]: https://git-scm.com/book/en/v2/Git-Basics-Tagging
 <!-- End References Index -->
 
 ## Introduction
@@ -341,7 +343,9 @@ This is a pretty common configuration. Run any of those NPM scripts like this:
 npm run <script-name>
 ```
 
-Instead of starting the two servers (Laravel and Vite) manually, we'll utilize the scripts defined in `composer.json`. Take a look at that file and you'll find a lot of convenience scripts. The Composer `dev` script will run Laravel and Vite in parallel using a package called [concurrently].
+Instead of starting the two servers (Laravel and Vite) manually, we'll utilize the scripts defined in `composer.json`.
+
+The `dev` command executes a Node.js script called `dev-server.js`. This script automatically reads the current version [tag from Git][Git:Tagging] (when available) and exposes it as an [environment variable] to the development processes. The script then starts Laravel, the queue worker, and Vite in parallel using [concurrently]. We use this approach because not all contributors have Git installed via command line (some may only use GitHub Desktop), and the logic was becoming too complex for inline composer scripts.
 
 ### Start the dev server with hot reloading:
 
@@ -408,3 +412,5 @@ If everything is set up correctly, this is what you should be able to see withou
 - [Artisan Console - Laravel 12.x - The PHP Framework For Web Artisans][Artisan]
 - [Vite | Next Generation Frontend Tooling][Vite]
 - [concurrently - npm][concurrently]
+- [Environment variable - Wikipedia][Environment variable]
+- [Git - Tagging][Git:Tagging]
