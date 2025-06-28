@@ -47,7 +47,7 @@
 
 ## Introduction
 
-This guide provides a step-by-step explanation for installing and setting up the local development environment for PROJECTNAME.
+This guide provides a step-by-step explanation for installing and setting up the local development environment for LADIS.
 
 > [!NOTE]
 > We try to make this as easy and thorough as possible but we simply can't cover each and every detail of every tool used in the setup.
