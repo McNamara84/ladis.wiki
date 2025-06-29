@@ -293,6 +293,11 @@ MAIL_FROM_ADDRESS="ladis@fh-potsdam.de"
 MAIL_FROM_NAME="${APP_NAME}"
 ```
 
+> [!IMPORTANT]
+> Note that `MAILSERVERHOST`, `MAILSERVERUSERNAME` and `MAILSERVERPASSWORD` are placeholders. Replace them with your actual mail server credentials. Depending on the mail server configuration you might also have to update `MAIL_PORT` and some servers require 2FA.
+
+You can always use `MAIL_MAILER=log` instead of a real email server. You'll find the messages in `storage/logs/laravel.log`.
+
 ### Step 6: Generate Application Key
 
 [Laravel] requires a unique application key for encryption and security purposes. This key is generated with [Artisan], the command line interface included with Laravel. 
