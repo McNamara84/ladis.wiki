@@ -262,7 +262,10 @@ In the next step we'll update the Laravel environment and configure the database
 
 ### Step 5: Environment Configuration
 
-Laravel applications [use environment files to manage configuration settings][Laravel:conf] that vary between different users and environments (development, staging, production).
+Laravel applications [use environment files to manage configuration settings][Laravel:conf] that vary between different users and environments (development, staging, production). Per-user settings are store in `.env`.
+
+> [!CAUTION]
+> Never commit your `.env` file to version control as it may contain sensitive information like database credentials and API keys.
 
 1. Copy the example environment file:
    ```bash
@@ -275,10 +278,20 @@ Laravel applications [use environment files to manage configuration settings][La
    DB_DATABASE=database/database.sqlite
    ```
 
-Unless you want to get fancy, like using a custom local domain, there's nothing else to configure.
+#### E-Mail Configuration
 
-> [!CAUTION]
-> Never commit your `.env` file to version control as it may contain sensitive information like database credentials and API keys.
+Update the email configuration in your `.env` file:
+
+```ini
+MAIL_MAILER=smtp
+MAIL_SCHEME=null
+MAIL_HOST=MAILSERVERHOST
+MAIL_PORT=465
+MAIL_USERNAME=MAILSERVERUSERNAME
+MAIL_PASSWORD=MAILSERVERPASSWORD
+MAIL_FROM_ADDRESS="ladis@fh-potsdam.de"
+MAIL_FROM_NAME="${APP_NAME}"
+```
 
 ### Step 6: Generate Application Key
 
