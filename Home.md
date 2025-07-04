@@ -1,4 +1,4 @@
-Welcome to the PROJECTNAME wiki!
+Welcome to the LADIS wiki!
 
 * [[Development Environment Setup]]
 * [[Contribute to this project]]
