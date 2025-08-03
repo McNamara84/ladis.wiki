@@ -10,4 +10,4 @@ Welcome to the LADIS wiki!
 
 ## View Components
 
-* [[View Component: Contact]]
+* [[View Component Contact]]
