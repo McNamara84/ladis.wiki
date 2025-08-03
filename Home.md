@@ -7,3 +7,7 @@ Welcome to the LADIS wiki!
 * [[Adding new models]]
 * [[Adding unit tests]]
 * [[Adding controllers and views]]
+
+## View Components
+
+* [[View Component: Contact]]
