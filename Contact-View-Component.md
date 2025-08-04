@@ -1,4 +1,4 @@
-The `x-contact` view component and it's derivates render structured contact information. The data is stored in JSON files following [Schema.org](https://schema.org/docs/gs.html) rules and is provided by the `ContactsService`.
+The `x-contact` view component and it's derivates render structured contact information. The data is stored in JSON files following [Schema.org](https://schema.org/docs/gs.html) rules and is provided by the [[Contacts Service]].
 
 This approach aims to solve two main concerns:
 
