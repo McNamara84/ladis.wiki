@@ -1,6 +1,9 @@
-Welcome to the LADIS wiki!
+## Getting started
 
 * [[Development Environment Setup]]
+
+## Contributing
+
 * [[Contribute to this project]]
 * [[Guidelines for reviews]]
 * [[Adding a new table with a new migration]]
