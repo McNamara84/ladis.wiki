@@ -65,6 +65,18 @@ The contacts service provides the following methods for checking and retrieving 
 - `all()`: Returns all contacts.
 - `getMultiple(array $ids)`: Returns multiple contacts by ID.
 
+### Contact Model Instances
+
+The contacts service returns instances of `app/Services/Contact/Models/Contact.php`. The class provides convience methods for accessing the contact data and is used by the view components to display the contact data.
+
+- `getJson()`: Returns the raw JSON data.
+- `getData()`: Returns the contact data as an array.
+- `any(array $properties)`: Checks if the contact has any of the given properties.
+- `hasDetails()`: Checks if the contact has any details (`address`, `url`, `email`, `telephone`, `faxNumber`).
+- `formatName(?string $format = null)`: Returns the formatted name as defined by the name format.
+- `__get($name)`: Returns the value of the given property. Supports dot notation for nested properties.
+- `__isset($name)`: Checks if the given property is set. Supports dot notation for nested properties.
+
 ## References
 
 - [JSON-LD - JSON for Linked Data][JSON-LD]
