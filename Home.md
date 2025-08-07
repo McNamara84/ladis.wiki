@@ -18,3 +18,7 @@
 ## Services
 
 * [[Contacts Service]]
+
+## Utilities
+
+* [[Global Utility Functions]]
